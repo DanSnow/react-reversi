@@ -189,7 +189,7 @@ overrides:
   minimatch@<3.1.4: 11.0.10
   rollup@>=4.0.0 <4.59.0: 4.70.0
   seroval@<1.4.1: 1.8.5
-  seroval@<=1.4.0: 1.8.5
+  seroval@<=1.4.0: 1.8.6
   uuid@>=13.0.0 <13.0.1: 14.0.3
 
 importers:
@@ -3770,6 +3770,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   globby@11.1.0:
     resolution: {integrity: sha512-jhIXaOzy1sb8IyocaruWSn1TjmnBVs8Ayhcy83rmxNJ8q2uWKCAj3CnJY+KpGSXCueAPc0i05kVvVKtP1t9S3g==}
