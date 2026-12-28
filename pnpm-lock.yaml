@@ -411,8 +411,8 @@ importers:
         specifier: 24.0.1
         version: 24.0.1(@svgr/core@8.1.0(@typescript/typescript6@6.0.2)(supports-color@7.2.0))(@vue/compiler-sfc@3.5.43)(esbuild@0.28.2)(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
       unplugin-macros:
-        specifier: 0.23.5
-        version: 0.23.5(esbuild@0.28.2)(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))(vitest@5.1.2)
+        specifier: 0.23.6
+        version: 0.23.6(esbuild@0.28.2)(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))(vitest@5.1.2)
       vite:
         specifier: 8.4.5
         version: 8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)
@@ -5083,8 +5083,8 @@ packages:
       svelte:
         optional: true
 
-  unplugin-macros@0.23.5:
-    resolution: {integrity: sha512-OQdVo5I0sQ/7HG85ewm7ci2FWp3GMvEkr5lkd4eP7AVYizGX9oE6mZ/srnyFR3dJqIMHXj+QJ7T/zi4eHddnow==}
+  unplugin-macros@0.23.6:
+    resolution: {integrity: sha512-uz7puphO0XdSOTfNP1V/+rioo1CoNVZ54pu1Ow+kzLMYe/8X4IRjXBeTbFkymdw5t1rs7cT1lrsjFJE2Fx2AFA==}
     engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
     peerDependencies:
       unrun: ^0.3.1
@@ -9786,7 +9786,7 @@ snapshots:
       - vite
       - webpack
 
-  unplugin-macros@0.23.5(esbuild@0.28.2)(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))(vitest@5.1.2):
+  unplugin-macros@0.23.6(esbuild@0.28.2)(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))(vitest@5.1.2):
     dependencies:
       import-without-cache: 0.4.1
       magic-string-ast: 2.1.1
