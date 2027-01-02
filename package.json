@@ -1,6 +1,6 @@
 {
   "name": "react-reversi",
-  "version": "2.7.4",
+  "version": "2.7.5",
   "description": "Reversi game implement in React",
   "keywords": [
     "game",
@@ -92,7 +92,7 @@
     "eslint-plugin-storybook": "10.6.11",
     "gh-pages": "6.3.0",
     "happy-dom": "21.0.4",
-    "jotai-babel": "0.4.0",
+    "jotai-babel": "0.3.0",
     "jotai-devtools": "0.15.1",
     "knip": "6.59.0",
     "madge": "8.0.0",
